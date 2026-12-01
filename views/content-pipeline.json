@@ -1,0 +1,48 @@
+{
+  "title": "Content pipeline",
+  "components": [
+    { "id": "h", "type": "heading", "text": "Content pipeline: 7 stages" },
+    { "id": "sub", "type": "text", "text": "Live view. Claude edits this file during the conversation and the page redraws in place. Changed parts flash." },
+    { "id": "flow", "type": "diagram", "mermaid": "flowchart LR\n  I[01 Ideation] --> C[02 Capture]\n  C --> CR[03 Creation]\n  CR --> B[04 Breakdown]\n  B -->|video| R[05 Recording]\n  R --> E[06 Editing]\n  E --> P[07 Publishing]\n  B -->|text| P\n  CR -->|article| P" },
+    { "id": "stages", "type": "row", "children": [
+      { "id": "s1", "type": "card", "tone": "yellow", "title": "01 Ideation", "body": "Note → Distil → Grill → summary", "chips": [{ "text": "idea-to-script" }] },
+      { "id": "s2", "type": "card", "tone": "blue", "title": "02 Capture", "body": "`raw/` → `wiki/` → `preview/` → `output/`\nPreview holds candidate clusters until Simon picks one.", "chips": [{ "text": "translate", "style": "todo" }, { "text": "edges", "style": "todo" }] },
+      { "id": "s3", "type": "card", "tone": "yellow", "title": "03 Creation", "body": "Brief → Interview → Draft → Proof → Lock", "chips": [{ "text": "grill-me" }, { "text": "Long-form format", "style": "ref" }] },
+      { "id": "s4", "type": "card", "tone": "blue", "title": "04 Breakdown", "body": "Split → Multiply → Convert", "chips": [{ "text": "split", "style": "todo" }, { "text": "multiply", "style": "todo" }, { "text": "convert", "style": "todo" }] }
+    ]},
+    { "id": "stages2", "type": "row", "children": [
+      { "id": "s5", "type": "card", "tone": "yellow", "title": "05 Recording", "body": "Scene sheet → Record → AirDrop", "chips": [{ "text": "script-to-scene-sheet" }] },
+      { "id": "s6", "type": "card", "tone": "blue", "title": "06 Editing", "body": "Mac job edit → Simon reviews", "chips": [{ "text": "standard-edit", "style": "todo" }] },
+      { "id": "s7", "type": "card", "tone": "blue", "title": "07 Publishing", "body": "Calendar → scheduled post job", "chips": [{ "text": "calendar", "style": "todo" }, { "text": "post", "style": "todo" }] },
+      { "id": "end", "type": "card", "tone": "green", "title": "Endpoint", "body": "Posted, on the calendar" }
+    ]},
+    { "id": "skills-h", "type": "subheading", "text": "Skills" },
+    { "id": "skills-chart", "type": "chart", "spec": {
+      "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+      "width": "container", "height": 160,
+      "data": { "values": [
+        { "status": "Exists", "count": 3 },
+        { "status": "To build", "count": 8 }
+      ]},
+      "mark": { "type": "bar", "cornerRadiusEnd": 4 },
+      "encoding": {
+        "y": { "field": "status", "type": "nominal", "title": null },
+        "x": { "field": "count", "type": "quantitative", "title": "Skills" },
+        "color": { "field": "status", "type": "nominal", "legend": null, "scale": { "range": ["#8f7fe8", "#dedaff"] } }
+      }
+    }},
+    { "id": "skills-table", "type": "table", "columns": ["Skill", "Stage", "Status"], "rows": [
+      ["idea-to-script", "01 Ideation", "Exists"],
+      ["translate", "02 Capture", "To build"],
+      ["edges", "02 Capture", "To build"],
+      ["grill-me", "03 Creation", "Exists"],
+      ["split", "04 Breakdown", "To build"],
+      ["multiply", "04 Breakdown", "To build"],
+      ["convert", "04 Breakdown", "Matt's course or build"],
+      ["script-to-scene-sheet", "05 Recording", "Exists"],
+      ["standard-edit", "06 Editing", "To build"],
+      ["calendar", "07 Publishing", "To build"],
+      ["post", "07 Publishing", "To build"]
+    ]}
+  ]
+}

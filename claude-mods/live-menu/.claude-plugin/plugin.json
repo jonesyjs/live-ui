@@ -1,0 +1,1 @@
+{ "name": "live-menu", "version": "0.1.0", "description": "Adaptive Live UI menu beside the chat: actions that fit the open file, recent screen views", "types": "./types/index.d.ts" }

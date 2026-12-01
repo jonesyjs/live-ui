@@ -1,0 +1,2893 @@
+{
+ "title": "Process map",
+ "elements": [
+  {
+   "type": "text",
+   "id": "title",
+   "x": 0,
+   "y": -120,
+   "text": "Content creation process map",
+   "fontSize": 36
+  },
+  {
+   "type": "text",
+   "id": "subtitle",
+   "x": 0,
+   "y": -70,
+   "text": "Roles down, phases across. Yellow = Simon, blue = Claude. Purple tags = skills (outlined = to build).",
+   "fontSize": 16,
+   "strokeColor": "#595959"
+  },
+  {
+   "type": "rectangle",
+   "id": "lane0",
+   "x": -200,
+   "y": 120,
+   "width": 5410,
+   "height": 200,
+   "backgroundColor": "#fffbed",
+   "strokeColor": "transparent",
+   "locked": true
+  },
+  {
+   "type": "text",
+   "id": "lanelabel0",
+   "x": -190,
+   "y": 208.0,
+   "text": "Creator\nSimon",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "lane1",
+   "x": -200,
+   "y": 330,
+   "width": 5410,
+   "height": 200,
+   "backgroundColor": "#f0f5fd",
+   "strokeColor": "transparent",
+   "locked": true
+  },
+  {
+   "type": "text",
+   "id": "lanelabel1",
+   "x": -190,
+   "y": 418.0,
+   "text": "Agent\nClaude",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "lane2",
+   "x": -200,
+   "y": 540,
+   "width": 5410,
+   "height": 200,
+   "backgroundColor": "#fffbed",
+   "strokeColor": "transparent",
+   "locked": true
+  },
+  {
+   "type": "text",
+   "id": "lanelabel2",
+   "x": -190,
+   "y": 628.0,
+   "text": "Producer\nSimon",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "lane3",
+   "x": -200,
+   "y": 750,
+   "width": 5410,
+   "height": 200,
+   "backgroundColor": "#f0f5fd",
+   "strokeColor": "transparent",
+   "locked": true
+  },
+  {
+   "type": "text",
+   "id": "lanelabel3",
+   "x": -190,
+   "y": 838.0,
+   "text": "Mac runner\nClaude jobs",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "lane4",
+   "x": -200,
+   "y": 960,
+   "width": 5410,
+   "height": 200,
+   "backgroundColor": "#fffbed",
+   "strokeColor": "transparent",
+   "locked": true
+  },
+  {
+   "type": "text",
+   "id": "lanelabel4",
+   "x": -190,
+   "y": 1048.0,
+   "text": "Reviewer\nSimon",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "group-idea-to-script",
+   "x": 215,
+   "y": 126,
+   "width": 750,
+   "height": 390,
+   "backgroundColor": "transparent",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "strokeStyle": "dashed",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ph0",
+   "x": 0,
+   "y": 30,
+   "width": 960,
+   "height": 70,
+   "backgroundColor": "#eeeeee",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "1 Ideation",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ph1",
+   "x": 990,
+   "y": 30,
+   "width": 770,
+   "height": 70,
+   "backgroundColor": "#eeeeee",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "2 Capture",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ph2",
+   "x": 1790,
+   "y": 30,
+   "width": 960,
+   "height": 70,
+   "backgroundColor": "#eeeeee",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "3 Creation",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ph3",
+   "x": 2780,
+   "y": 30,
+   "width": 770,
+   "height": 70,
+   "backgroundColor": "#eeeeee",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "4 Breakdown",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ph4",
+   "x": 3580,
+   "y": 30,
+   "width": 580,
+   "height": 70,
+   "backgroundColor": "#eeeeee",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "5 Recording",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ph5",
+   "x": 4190,
+   "y": 30,
+   "width": 390,
+   "height": 70,
+   "backgroundColor": "#eeeeee",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "6 Editing",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ph6",
+   "x": 4610,
+   "y": 30,
+   "width": 580,
+   "height": 70,
+   "backgroundColor": "#eeeeee",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "7 Publishing",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "trig",
+   "x": 15,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#adf0c7",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Trigger: a work block ends",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note",
+   "x": 15,
+   "y": 178,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Write block notes",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "distil",
+   "x": 230,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#a0c4fb",
+   "strokeColor": "#2e2470",
+   "label": {
+    "text": "Distil: notes from blank canvas",
+    "fontSize": 15
+   },
+   "strokeWidth": 3
+  },
+  {
+   "type": "rectangle",
+   "id": "grillq",
+   "x": 450,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#a0c4fb",
+   "strokeColor": "#2e2470",
+   "label": {
+    "text": "Grill: one question per turn",
+    "fontSize": 15
+   },
+   "strokeWidth": 3
+  },
+  {
+   "type": "rectangle",
+   "id": "answer",
+   "x": 450,
+   "y": 178,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Simon answers, often by voice",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "summary",
+   "x": 790,
+   "y": 178,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Approve the summary",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "raw",
+   "x": 1005,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#d3f9d8",
+   "strokeColor": "#2f9e44",
+   "label": {
+    "text": "① Save the summary to raw/\n(never edited)",
+    "fontSize": 15
+   },
+   "strokeWidth": 2
+  },
+  {
+   "type": "rectangle",
+   "id": "translate",
+   "x": 1195,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#d3f9d8",
+   "strokeColor": "#2f9e44",
+   "label": {
+    "text": "② Translate: add it to wiki/ as a node, as is",
+    "fontSize": 15
+   },
+   "strokeWidth": 2
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-translate",
+   "x": 1195,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "translate (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "wiki",
+   "x": 1385,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Crawl nodes, define edges",
+    "fontSize": 15
+   },
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-wiki",
+   "x": 1385,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "edges (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "output",
+   "x": 1575,
+   "y": 178,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Pick a cluster → output/",
+    "fontSize": 15
+   },
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "brief",
+   "x": 1805,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Write the interview brief",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "interview",
+   "x": 1995,
+   "y": 178,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Interview, round 1",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-interview",
+   "x": 1995,
+   "y": 138,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#dedaff",
+   "strokeColor": "transparent",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "grill-me",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "draft",
+   "x": 2185,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Draft into the format",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "proof",
+   "x": 2375,
+   "y": 178,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Proof, round 2",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-proof",
+   "x": 2375,
+   "y": 138,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#dedaff",
+   "strokeColor": "transparent",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "grill-me",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "lock",
+   "x": 2565,
+   "y": 178,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Lock the article",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "split",
+   "x": 2795,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Split into 7 points",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-split",
+   "x": 2795,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "split (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "multiply",
+   "x": 2985,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#adf0c7",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Multiply: Format Pyramid (live edit)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-multiply",
+   "x": 2985,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "multiply (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "convert",
+   "x": 3175,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#ffd8a8",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Convert per platform (one edit, both views)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-convert",
+   "x": 3175,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "convert (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "textrev",
+   "x": 3365,
+   "y": 1018,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Approve text pieces",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "scene",
+   "x": 3595,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Make the scene sheet",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-scene",
+   "x": 3595,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#dedaff",
+   "strokeColor": "transparent",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "script-to-scene-sheet",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "record",
+   "x": 3785,
+   "y": 598,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Record each scene",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "transfer",
+   "x": 3975,
+   "y": 598,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "AirDrop clips to the Mac",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "edit",
+   "x": 4205,
+   "y": 808,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Edit to the standard",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-edit",
+   "x": 4205,
+   "y": 768,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "standard-edit (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "vidrev",
+   "x": 4395,
+   "y": 1018,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Review the video",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "calendar",
+   "x": 4625,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Write the calendar entry",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-calendar",
+   "x": 4625,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "calendar (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "post",
+   "x": 4815,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#c6dcff",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Scheduled job posts it",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-post",
+   "x": 4815,
+   "y": 348,
+   "width": 160,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#8f7fe8",
+   "strokeWidth": 2,
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "post (to build)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "end",
+   "x": 5005,
+   "y": 388,
+   "width": 160,
+   "height": 110,
+   "backgroundColor": "#adf0c7",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Endpoint: posted",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e0",
+   "x": 95.0,
+   "y": 388,
+   "width": 0.0,
+   "height": -100,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0.0,
+     -100
+    ]
+   ],
+   "start": {
+    "id": "trig"
+   },
+   "end": {
+    "id": "note"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e1",
+   "x": 175,
+   "y": 233.0,
+   "width": 30,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "note"
+   },
+   "end": {
+    "id": "distil"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e2",
+   "x": 365,
+   "y": 443.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "distil"
+   },
+   "end": {
+    "id": "grillq"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e3",
+   "x": 610,
+   "y": 443.0,
+   "width": -160,
+   "height": -210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -160,
+     -210.0
+    ]
+   ],
+   "start": {
+    "id": "grillq"
+   },
+   "end": {
+    "id": "answer"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "startSide": "t",
+   "endSide": "b"
+  },
+  {
+   "type": "arrow",
+   "id": "e4",
+   "x": 610,
+   "y": 233.0,
+   "width": 15,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "answer"
+   },
+   "end": {
+    "id": "gate-place"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e5",
+   "x": 935,
+   "y": 233.0,
+   "width": 70,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "summary"
+   },
+   "end": {
+    "id": "raw"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e6",
+   "x": 1165,
+   "y": 443.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "raw"
+   },
+   "end": {
+    "id": "translate"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e7",
+   "x": 1355,
+   "y": 443.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "translate"
+   },
+   "end": {
+    "id": "wiki"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e8",
+   "x": 1545,
+   "y": 443.0,
+   "width": 30,
+   "height": -210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     -210.0
+    ]
+   ],
+   "start": {
+    "id": "wiki"
+   },
+   "end": {
+    "id": "output"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e9",
+   "x": 1735,
+   "y": 233.0,
+   "width": 70,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "output"
+   },
+   "end": {
+    "id": "brief"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "cluster",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e10",
+   "x": 1965,
+   "y": 443.0,
+   "width": 30,
+   "height": -210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     -210.0
+    ]
+   ],
+   "start": {
+    "id": "brief"
+   },
+   "end": {
+    "id": "interview"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e11",
+   "x": 2155,
+   "y": 233.0,
+   "width": 30,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "interview"
+   },
+   "end": {
+    "id": "draft"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e12",
+   "x": 2345,
+   "y": 443.0,
+   "width": 30,
+   "height": -210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     -210.0
+    ]
+   ],
+   "start": {
+    "id": "draft"
+   },
+   "end": {
+    "id": "proof"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e13",
+   "x": 2535,
+   "y": 233.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "proof"
+   },
+   "end": {
+    "id": "lock"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e14",
+   "x": 2725,
+   "y": 233.0,
+   "width": 70,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "lock"
+   },
+   "end": {
+    "id": "split"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e15",
+   "x": 2955,
+   "y": 443.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "split"
+   },
+   "end": {
+    "id": "multiply"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e16",
+   "x": 3145,
+   "y": 443.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "multiply"
+   },
+   "end": {
+    "id": "convert"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e17",
+   "x": 3335,
+   "y": 443.0,
+   "width": 30,
+   "height": 630.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     630.0
+    ]
+   ],
+   "start": {
+    "id": "convert"
+   },
+   "end": {
+    "id": "textrev"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "text",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e18",
+   "x": 3335,
+   "y": 443.0,
+   "width": 260,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     260,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "convert"
+   },
+   "end": {
+    "id": "scene"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "video",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e19",
+   "x": 3755,
+   "y": 443.0,
+   "width": 30,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "scene"
+   },
+   "end": {
+    "id": "record"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e20",
+   "x": 3945,
+   "y": 653.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "record"
+   },
+   "end": {
+    "id": "transfer"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e21",
+   "x": 4135,
+   "y": 653.0,
+   "width": 70,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "transfer"
+   },
+   "end": {
+    "id": "edit"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e22",
+   "x": 4365,
+   "y": 863.0,
+   "width": 30,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "edit"
+   },
+   "end": {
+    "id": "vidrev"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e23",
+   "x": 4555,
+   "y": 1073.0,
+   "width": 70,
+   "height": -630.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     -630.0
+    ]
+   ],
+   "start": {
+    "id": "vidrev"
+   },
+   "end": {
+    "id": "calendar"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "approved",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e24",
+   "x": 3525,
+   "y": 1073.0,
+   "width": 1100,
+   "height": -630.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1100,
+     -630.0
+    ]
+   ],
+   "start": {
+    "id": "textrev"
+   },
+   "end": {
+    "id": "calendar"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "approved",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e25",
+   "x": 2725,
+   "y": 233.0,
+   "width": 1900,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1900,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "lock"
+   },
+   "end": {
+    "id": "calendar"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "article",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e26",
+   "x": 4785,
+   "y": 443.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "calendar"
+   },
+   "end": {
+    "id": "post"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "e27",
+   "x": 4975,
+   "y": 443.0,
+   "width": 30,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "post"
+   },
+   "end": {
+    "id": "end"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "sticky-live",
+   "x": 3005,
+   "y": 238,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Hi Simon: Claude just added this note.",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "diamond",
+   "id": "gate-place",
+   "x": 625,
+   "y": 178,
+   "width": 150,
+   "height": 110,
+   "backgroundColor": "#ffd8a8",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "3 of 5 PLACE?",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e-gate-yes",
+   "x": 775,
+   "y": 233.0,
+   "width": 15,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "gate-place"
+   },
+   "end": {
+    "id": "summary"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "yes",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e-gate-no",
+   "x": 775,
+   "y": 233.0,
+   "width": -325,
+   "height": 210.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -325,
+     210.0
+    ]
+   ],
+   "start": {
+    "id": "gate-place"
+   },
+   "end": {
+    "id": "grillq"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "no: ask for a sharper moment",
+    "fontSize": 12
+   },
+   "strokeStyle": "dashed",
+   "startSide": "b",
+   "endSide": "r"
+  },
+  {
+   "type": "rectangle",
+   "id": "tag-idea-to-script",
+   "x": 230,
+   "y": 134,
+   "width": 330,
+   "height": 30,
+   "backgroundColor": "#dedaff",
+   "strokeColor": "transparent",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "Skill: idea-to-script  (Distil → Grill → PLACE → summary)",
+    "fontSize": 12,
+    "strokeColor": "#2e2470"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "walk-note",
+   "x": 1005,
+   "y": 228,
+   "width": 300,
+   "height": 80,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Capture walkthrough done. raw/ → wiki/ → output/",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "text",
+   "id": "tbl-skills-title",
+   "x": 0,
+   "y": 1210,
+   "text": "Skills table (built from boxes)",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r0-c0",
+   "x": 0,
+   "y": 1260,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#e7e7e7",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "Skill",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r0-c1",
+   "x": 260,
+   "y": 1260,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#e7e7e7",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "Stage",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r0-c2",
+   "x": 460,
+   "y": 1260,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#e7e7e7",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "Status",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r1-c0",
+   "x": 0,
+   "y": 1300,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "idea-to-script",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r1-c1",
+   "x": 260,
+   "y": 1300,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "01 Ideation",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r1-c2",
+   "x": 460,
+   "y": 1300,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#dedaff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "Exists",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r2-c0",
+   "x": 0,
+   "y": 1340,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "translate",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r2-c1",
+   "x": 260,
+   "y": 1340,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "02 Capture",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r2-c2",
+   "x": 460,
+   "y": 1340,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "To build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r3-c0",
+   "x": 0,
+   "y": 1380,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "edges",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r3-c1",
+   "x": 260,
+   "y": 1380,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "02 Capture",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r3-c2",
+   "x": 460,
+   "y": 1380,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "To build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r4-c0",
+   "x": 0,
+   "y": 1420,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "grill-me",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r4-c1",
+   "x": 260,
+   "y": 1420,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "03 Creation",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r4-c2",
+   "x": 460,
+   "y": 1420,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#dedaff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "Exists",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r5-c0",
+   "x": 0,
+   "y": 1460,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "split",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r5-c1",
+   "x": 260,
+   "y": 1460,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "04 Breakdown",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r5-c2",
+   "x": 460,
+   "y": 1460,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "To build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r6-c0",
+   "x": 0,
+   "y": 1500,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "multiply",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r6-c1",
+   "x": 260,
+   "y": 1500,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "04 Breakdown",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r6-c2",
+   "x": 460,
+   "y": 1500,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "To build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r7-c0",
+   "x": 0,
+   "y": 1540,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "convert",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r7-c1",
+   "x": 260,
+   "y": 1540,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "04 Breakdown",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r7-c2",
+   "x": 460,
+   "y": 1540,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "Matt's course or build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r8-c0",
+   "x": 0,
+   "y": 1580,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "script-to-scene-sheet",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r8-c1",
+   "x": 260,
+   "y": 1580,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "05 Recording",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r8-c2",
+   "x": 460,
+   "y": 1580,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#dedaff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "Exists",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r9-c0",
+   "x": 0,
+   "y": 1620,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "standard-edit",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r9-c1",
+   "x": 260,
+   "y": 1620,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "06 Editing",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r9-c2",
+   "x": 460,
+   "y": 1620,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "To build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r10-c0",
+   "x": 0,
+   "y": 1660,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "calendar",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r10-c1",
+   "x": 260,
+   "y": 1660,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "07 Publishing",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r10-c2",
+   "x": 460,
+   "y": 1660,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "To build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r11-c0",
+   "x": 0,
+   "y": 1700,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "post",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r11-c1",
+   "x": 260,
+   "y": 1700,
+   "width": 200,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "07 Publishing",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "tbl-skills-r11-c2",
+   "x": 460,
+   "y": 1700,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#fff6b6",
+   "strokeColor": "#c9c9c9",
+   "strokeWidth": 1,
+   "roundness": null,
+   "label": {
+    "text": "To build",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-1",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Episode (header)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-2",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Views (header)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-3",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Status (header)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-4",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Ep 1: Intro",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-5",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "1,200",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-6",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Published",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-7",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Ep 2: Tools",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-8",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "3,450",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-9",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Editing",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-10",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Ep 3: Q&A",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-11",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "0",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "note-12",
+   "x": 0,
+   "y": -260,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Recording",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-1",
+   "x": 0,
+   "y": 2000,
+   "width": 260,
+   "height": 110,
+   "backgroundColor": "#adf0c7",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Content Ritual\n60 min/month capture\n(ours: daily, ✅)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-2",
+   "x": 380,
+   "y": 2000,
+   "width": 260,
+   "height": 110,
+   "backgroundColor": "#adf0c7",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Document\nFounder brain\n(ours: Grill + summary, ✅)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-3",
+   "x": 760,
+   "y": 2000,
+   "width": 260,
+   "height": 110,
+   "backgroundColor": "#ffc9c9",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Content Waterfall\n1 idea → 30 pieces\n(ours: missing ❌)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-4",
+   "x": 1140,
+   "y": 2000,
+   "width": 280,
+   "height": 110,
+   "backgroundColor": "#ffc9c9",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Measure\nContent ID → UTM → leads → cash\n(ours: missing ❌)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-5",
+   "x": 190,
+   "y": 2220,
+   "width": 260,
+   "height": 110,
+   "backgroundColor": "#ffd8a8",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Curate\nTaste library → brief\n(ours: research only 🟡)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-6",
+   "x": 500,
+   "y": 2220,
+   "width": 220,
+   "height": 110,
+   "backgroundColor": "#ffc9c9",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Organize\nProof library\n(ours: none ❌)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-7",
+   "x": 640,
+   "y": 2440,
+   "width": 200,
+   "height": 100,
+   "backgroundColor": "#adf0c7",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Instagram\nReels, carousels\n(ours: Reel ✅)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-8",
+   "x": 870,
+   "y": 2440,
+   "width": 200,
+   "height": 100,
+   "backgroundColor": "#ffc9c9",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "LinkedIn\nAuthority posts\n(adapter ❌)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-9",
+   "x": 1100,
+   "y": 2440,
+   "width": 200,
+   "height": 100,
+   "backgroundColor": "#ffc9c9",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "X\nHot-topic threads\n(adapter ❌)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shape-10",
+   "x": 1330,
+   "y": 2440,
+   "width": 220,
+   "height": 100,
+   "backgroundColor": "#ffc9c9",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "YouTube / Newsletter\nTitles, scripts\n(later ❌)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-1",
+   "x": 260,
+   "y": 2055.0,
+   "width": 120,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     120,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "shape-1"
+   },
+   "end": {
+    "id": "shape-2"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-2",
+   "x": 640,
+   "y": 2055.0,
+   "width": 120,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     120,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "shape-2"
+   },
+   "end": {
+    "id": "shape-3"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "one idea",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-3",
+   "x": 1020,
+   "y": 2055.0,
+   "width": 120,
+   "height": 0.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     120,
+     0.0
+    ]
+   ],
+   "start": {
+    "id": "shape-3"
+   },
+   "end": {
+    "id": "shape-4"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-4",
+   "x": 450,
+   "y": 2275.0,
+   "width": -70,
+   "height": -220.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -70,
+     -220.0
+    ]
+   ],
+   "start": {
+    "id": "shape-5"
+   },
+   "end": {
+    "id": "shape-2"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "taste",
+    "fontSize": 12
+   },
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-5",
+   "x": 720,
+   "y": 2275.0,
+   "width": -340,
+   "height": -220.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -340,
+     -220.0
+    ]
+   ],
+   "start": {
+    "id": "shape-6"
+   },
+   "end": {
+    "id": "shape-2"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "proof",
+    "fontSize": 12
+   },
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-6",
+   "x": 1020,
+   "y": 2055.0,
+   "width": -380,
+   "height": 435.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -380,
+     435.0
+    ]
+   ],
+   "start": {
+    "id": "shape-3"
+   },
+   "end": {
+    "id": "shape-7"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-7",
+   "x": 1020,
+   "y": 2055.0,
+   "width": -150,
+   "height": 435.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -150,
+     435.0
+    ]
+   ],
+   "start": {
+    "id": "shape-3"
+   },
+   "end": {
+    "id": "shape-8"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-8",
+   "x": 1020,
+   "y": 2055.0,
+   "width": 80,
+   "height": 435.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     80,
+     435.0
+    ]
+   ],
+   "start": {
+    "id": "shape-3"
+   },
+   "end": {
+    "id": "shape-9"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "arrow-9",
+   "x": 1020,
+   "y": 2055.0,
+   "width": 310,
+   "height": 435.0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     310,
+     435.0
+    ]
+   ],
+   "start": {
+    "id": "shape-3"
+   },
+   "end": {
+    "id": "shape-10"
+   },
+   "strokeColor": "#313131",
+   "strokeWidth": 1.5,
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "note-13",
+   "x": 20,
+   "y": 1850,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#ffe86d",
+   "strokeColor": "transparent",
+   "label": {
+    "text": "Founder OS (Matt Gray), mapped onto ours. Green = we have it, orange = partial, red = missing. The waterfall is the build.",
+    "fontSize": 15
+   }
+  }
+ ]
+}

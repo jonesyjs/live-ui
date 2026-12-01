@@ -1,0 +1,26 @@
+# dependencies and builds
+node_modules/
+.venv/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# runtime data (written while the system runs)
+canvas-state/
+ui-state/
+closed-tabs/
+genui/*.json
+genui/.*.tmp
+views/approval.json
+canvas/*.tmp
+*.reorg-tmp
+
+# experiment run results (local)
+experiments/**/runs/
+__pycache__/

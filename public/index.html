@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live UI</title>
+<link rel="stylesheet" href="/style.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega@5.25.0/build/vega.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@5.16.3/build/vega-lite.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@6.24.0/build/vega-embed.min.js"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">Live UI</div>
+  <nav id="tabs"></nav>
+  <div id="status" class="status">connecting…</div>
+</header>
+<div id="error" class="error" hidden></div>
+<main id="view"></main>
+<script src="/app.js"></script>
+</body>
+</html>

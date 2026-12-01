@@ -1,0 +1,9 @@
+{
+  "title": "ICM stages",
+  "elements": [
+    { "type": "text", "id": "t", "x": 0, "y": -80, "text": "content-pipeline/ stage folders (from Mermaid)", "fontSize": 28 }
+  ],
+  "mermaid": [
+    { "id": "flow", "x": 0, "y": 0, "source": "flowchart LR\n  A[01-ideation] --> B[02-capture]\n  B --> C[03-creation]\n  C --> D[04-breakdown]\n  D -->|video| E[05-recording]\n  E --> F[06-editing]\n  F --> G[07-publishing]\n  D -->|text| G\n  C -->|article| G" }
+  ]
+}

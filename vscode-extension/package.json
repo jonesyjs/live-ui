@@ -1,0 +1,148 @@
+{
+  "name": "live-ui",
+  "displayName": "Live UI + Voice",
+  "description": "Talk to Claude and see answers on a live screen and canvas, inside VS Code.",
+  "version": "0.3.0",
+  "publisher": "simon-local",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "liveUi.start",
+        "title": "Start (server, screen, canvas)",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.stop",
+        "title": "Stop everything",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.openScreen",
+        "title": "Open Screen",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.openCanvas",
+        "title": "Open Canvas",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.voiceOn",
+        "title": "Voice On (continue the latest chat)",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.voiceOff",
+        "title": "Voice Off",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.openAsVisual",
+        "title": "Open as Visual",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.menu",
+        "title": "Menu",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.showLog",
+        "title": "Show Log",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.reloadViews",
+        "title": "Reload Docked Views",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.openVoiceTab",
+        "title": "Open Voice Tab",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.voiceWithSession",
+        "title": "Voice with a Session\u2026 (continue a Claude Code chat by voice)",
+        "category": "Live UI"
+      },
+      {
+        "command": "liveUi.voiceNew",
+        "title": "Voice: New Session (fresh conversation)",
+        "category": "Live UI"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "liveUi.openAsVisual",
+          "when": "resourceExtname =~ /\\.(md|markdown|txt)$/",
+          "group": "navigation@90"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "liveUi.openAsVisual",
+          "when": "resourceExtname =~ /\\.(md|markdown|txt)$/",
+          "group": "navigation@90"
+        }
+      ],
+      "editor/title/context": [
+        {
+          "command": "liveUi.openAsVisual",
+          "when": "resourceExtname =~ /\\.(md|markdown|txt)$/"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Live UI",
+      "properties": {
+        "liveUi.root": {
+          "type": "string",
+          "default": "~/Desktop/small-apps/live-ui",
+          "description": "Folder of the live-ui project (server.js, genui-app, canvas-app, voice)."
+        },
+        "liveUi.visualModel": {
+          "type": "string",
+          "default": "opus",
+          "description": "Claude model for 'Open as Visual' (headless claude -p)."
+        },
+        "liveUi.sendEditorContext": {
+          "type": "boolean",
+          "default": true,
+          "description": "Tell the voice bot which file is open and what is selected."
+        }
+      }
+    },
+    "viewsContainers": {
+      "secondarySidebar": [
+        {
+          "id": "liveUiVoice",
+          "title": "Voice",
+          "icon": "media/voice.svg"
+        }
+      ]
+    },
+    "views": {
+      "liveUiVoice": [
+        {
+          "type": "webview",
+          "id": "liveUi.voiceView",
+          "name": "Voice"
+        }
+      ]
+    }
+  }
+}
